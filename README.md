@@ -4,6 +4,9 @@
 
 Текущая версия: **0.1.1**
 
+<img width="1918" height="1078" alt="Screenshot 2026-12-25 004734" src="https://github.com/user-attachments/assets/69613e5c-67e1-445a-94e2-d59512eebbea" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-25 004351" src="https://github.com/user-attachments/assets/ed793624-02ba-4cbc-af9e-cb4a0e16666f" />
+
 ## Возможности
 
 - Уведомления iPhone на компьютере, стопки по приложениям
