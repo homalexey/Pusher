@@ -4,7 +4,8 @@
 
 Текущая версия: **1.0.0**
 
-<img width="1222" height="880" alt="image" src="https://github.com/user-attachments/assets/be5f9981-46b2-4172-b9f0-cb6df5297a33" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-30 140614" src="https://github.com/user-attachments/assets/e161fc26-4285-4415-a8c1-8e2bdbddd5d7" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-30 141507" src="https://github.com/user-attachments/assets/22a7af8a-42d9-4cc8-9270-456c18a6f90c" />
 
 ## Возможности
 
@@ -110,3 +111,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1
 ```
 
 Готовый установщик появится в папке `dist`.
+
+## Дизайн
+
+Дизайн приложения — [Рената Валеева](https://t.me/renatailnurovna)
